@@ -1,0 +1,21 @@
+
+SUMMARY REPORT — 2024-01-15
+==============================
+Total lines:       39
+INFO:              19
+WARNING:           5
+ERROR:             13
+CRITICAL:          2
+
+Top errors:
+Database connection lost x3 
+Authentication service unavailable x3 
+Failed to write log file x2 
+Payment service crashed x2 
+Failed to send email to user@gmail.com x1 
+Failed to process payment for order #443 x1 
+Failed to send email to admin@company.com x1 
+
+First event: 08:23:01
+Last event:  23:59:59
+            
