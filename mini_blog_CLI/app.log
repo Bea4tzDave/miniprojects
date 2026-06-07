@@ -1,0 +1,217 @@
+2026-06-01 21:47:30,666 | DEBUG | blog | Asking user for blog title and author.
+2026-06-01 21:48:00,213 | DEBUG | blog | Formatting user input: hh
+2026-06-01 21:48:00,214 | DEBUG | blog | Formatted input: hh
+2026-06-01 21:48:10,538 | DEBUG | blog | Formatting user input: dj
+2026-06-01 21:48:10,538 | DEBUG | blog | Formatted input: dj
+2026-06-01 21:48:11,997 | DEBUG | blog | Formatting user input: dj
+2026-06-01 21:48:11,997 | DEBUG | blog | Formatted input: dj
+2026-06-01 21:48:11,997 | INFO | storage | Loading post
+2026-06-01 21:48:11,997 | WARNING | storage | DB_FILE does not exist
+2026-06-01 21:48:11,997 | INFO | storage | Returning empty list as posts
+2026-06-01 21:48:11,998 | INFO | blog | Blog created succesfully - {'ID': 1, 'Title': 'hh', 'Content': 'dj', 'Author': 'dj'}
+2026-06-01 21:48:11,998 | INFO | storage | Saving posts
+2026-06-01 21:48:11,998 | INFO | storage | Sucessfully saved posts
+2026-06-01 21:49:11,317 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 21:49:18,125 | INFO | storage | Loading post
+2026-06-01 21:49:58,581 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 21:50:02,489 | INFO | storage | Loading post
+2026-06-01 21:50:02,491 | WARNING | storage | DB_FILE does not exist
+2026-06-01 21:50:02,491 | INFO | storage | Returning empty list as posts
+2026-06-01 21:50:02,492 | INFO | blog | Blog created succesfully - {'id': 1, 'Title': 'dd', 'Content': 'ff', 'Author': 'ff'}
+2026-06-01 21:50:02,492 | INFO | storage | Saving posts
+2026-06-01 21:50:02,493 | INFO | storage | Sucessfully saved posts
+2026-06-01 21:50:07,068 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 21:50:09,505 | INFO | storage | Loading post
+2026-06-01 21:50:09,506 | INFO | blog | Blog created succesfully - {'id': 2, 'Title': 'dd', 'Content': 'dd', 'Author': 'dd'}
+2026-06-01 21:50:09,507 | INFO | storage | Saving posts
+2026-06-01 21:50:09,508 | INFO | storage | Sucessfully saved posts
+2026-06-01 21:51:44,582 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 21:51:48,221 | INFO | storage | Loading post
+2026-06-01 21:51:48,222 | INFO | blog | ✓ Blog created successfully. (ID: 3)
+2026-06-01 21:51:48,223 | INFO | storage | Saving posts
+2026-06-01 21:51:48,225 | INFO | storage | Sucessfully saved posts
+2026-06-01 21:52:59,844 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 21:53:03,952 | INFO | storage | Loading post
+2026-06-01 21:53:03,953 | WARNING | storage | DB_FILE does not exist
+2026-06-01 21:53:03,953 | INFO | storage | Returning empty list as posts
+2026-06-01 21:53:03,954 | INFO | blog | ✓ Blog created successfully. (ID: 1)
+2026-06-01 21:53:03,954 | INFO | storage | Saving posts
+2026-06-01 21:53:03,955 | INFO | storage | Sucessfully saved posts
+2026-06-01 22:00:35,622 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 22:00:39,062 | INFO | storage | Loading post
+2026-06-01 22:00:39,062 | WARNING | storage | DB_FILE does not exist
+2026-06-01 22:00:39,063 | INFO | storage | Returning empty list as posts
+2026-06-01 22:00:39,063 | INFO | blog | ✓ Blog created successfully. (ID: 1)
+2026-06-01 22:00:39,064 | INFO | storage | Saving posts
+2026-06-01 22:00:39,065 | INFO | storage | Sucessfully saved posts
+2026-06-01 22:01:03,997 | DEBUG | blog | Asking user for blog contents.
+2026-06-01 22:01:07,368 | WARNING | blog | No content found
+2026-06-01 22:01:09,828 | INFO | storage | Loading post
+2026-06-01 22:01:09,830 | INFO | blog | ✓ Blog created successfully. (ID: 2)
+2026-06-01 22:01:09,834 | INFO | storage | Saving posts
+2026-06-01 22:01:09,835 | INFO | storage | Sucessfully saved posts
+2026-06-01 22:01:09,838 | INFO | storage | Loading post
+2026-06-03 21:17:26,629 | DEBUG | blog | Asking user for blog contents.
+2026-06-03 21:17:26,629 | INFO | storage | Loading post
+2026-06-03 21:17:26,630 | INFO | blog | ✓ Blog created successfully. (ID: 3)
+2026-06-03 21:17:26,630 | INFO | storage | Saving posts
+2026-06-03 21:17:26,631 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:17:26,631 | INFO | storage | Loading post
+2026-06-03 21:17:54,808 | DEBUG | blog | Asking user for blog contents.
+2026-06-03 21:17:54,808 | INFO | storage | Loading post
+2026-06-03 21:17:54,809 | INFO | blog | ✓ Blog created successfully. (ID: 4)
+2026-06-03 21:17:54,809 | INFO | storage | Saving posts
+2026-06-03 21:17:54,810 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:17:54,810 | INFO | storage | Loading post
+2026-06-03 21:19:31,167 | INFO | storage | Loading post
+2026-06-03 21:19:31,167 | DEBUG | blog | Asking user for blog contents.
+2026-06-03 21:19:31,167 | INFO | blog | ✓ Blog created successfully. (ID: 5)
+2026-06-03 21:19:31,167 | INFO | storage | Saving posts
+2026-06-03 21:19:31,167 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:19:59,899 | INFO | storage | Loading post
+2026-06-03 21:19:59,899 | DEBUG | blog | Asking user for blog contents.
+2026-06-03 21:19:59,899 | INFO | blog | ✓ Blog created successfully. (ID: 6)
+2026-06-03 21:19:59,899 | INFO | storage | Saving posts
+2026-06-03 21:19:59,900 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:20:07,063 | INFO | storage | Loading post
+2026-06-03 21:20:07,063 | DEBUG | blog | Asking user for blog contents.
+2026-06-03 21:20:07,063 | INFO | blog | ✓ Blog created successfully. (ID: 7)
+2026-06-03 21:20:07,063 | INFO | storage | Saving posts
+2026-06-03 21:20:07,064 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:20:45,902 | INFO | storage | Loading post
+2026-06-03 21:20:45,902 | DEBUG | blog | Asking user for blog contents.
+2026-06-03 21:20:52,258 | WARNING | blog | No title found
+2026-06-03 21:20:54,699 | WARNING | blog | No title found
+2026-06-03 21:21:13,846 | INFO | blog | ✓ Blog created successfully. (ID: 8)
+2026-06-03 21:21:13,846 | INFO | storage | Saving posts
+2026-06-03 21:21:13,846 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:21:30,331 | INFO | storage | Loading post
+2026-06-03 21:25:44,944 | INFO | storage | Loading post
+2026-06-03 21:25:44,945 | INFO | blog | Attempting to delete all posts.
+2026-06-03 21:25:57,557 | INFO | storage | Loading post
+2026-06-03 21:25:57,558 | INFO | blog | Attempting to delete all posts.
+2026-06-03 21:26:04,331 | INFO | storage | Loading post
+2026-06-03 21:26:04,332 | INFO | blog | Attempting to delete all posts.
+2026-06-03 21:26:10,725 | INFO | storage | Loading post
+2026-06-03 21:26:10,726 | INFO | blog | Attempting to delete all posts.
+2026-06-03 21:26:14,431 | INFO | storage | Saving posts
+2026-06-03 21:26:14,433 | INFO | storage | Sucessfully saved posts
+2026-06-03 21:26:14,433 | INFO | blog | ✓ All posts deleted successfully.
+2026-06-07 21:17:39,619 | INFO | __main__ | Starting application.
+2026-06-07 21:17:39,620 | INFO | storage | Loading post
+2026-06-07 21:17:39,621 | INFO | storage | Successfully loaded all posts
+2026-06-07 21:18:56,363 | INFO | __main__ | Starting application.
+2026-06-07 21:18:56,364 | INFO | storage | Loading post
+2026-06-07 21:18:56,365 | INFO | storage | Successfully loaded all posts
+2026-06-07 21:18:56,366 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:20:17,732 | DEBUG | __main__ | User selected option: python -u "/home/bea4tz_dave/Coding/miniprojects/mini_blog_CLI/main.py"
+2026-06-07 21:20:17,734 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:20:17,736 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:20:24,899 | DEBUG | __main__ | User selected option: python -u "/home/bea4tz_dave/Coding/miniprojects/mini_blog_CLI/main.py"
+2026-06-07 21:20:24,900 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:20:24,900 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:02,213 | DEBUG | __main__ | User selected option: python -u "/home/bea4tz_dave/Coding/miniprojects/mini_blog_CLI/main.py"
+2026-06-07 21:21:02,214 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:02,215 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:21,866 | INFO | __main__ | Starting application.
+2026-06-07 21:21:21,867 | INFO | storage | Loading post
+2026-06-07 21:21:21,867 | INFO | storage | Successfully loaded all posts
+2026-06-07 21:21:21,868 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:39,906 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:39,906 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:39,907 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:40,827 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:40,827 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:40,828 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:43,970 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:43,970 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:43,971 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:44,145 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:44,146 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:44,146 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:44,258 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:44,258 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:44,259 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:45,368 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:45,369 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:45,370 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:46,633 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:46,633 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:46,634 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:46,865 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:46,865 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:46,866 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:47,040 | DEBUG | __main__ | User selected option: 
+2026-06-07 21:21:47,042 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:21:47,042 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:21:48,138 | DEBUG | __main__ | User selected option: 1
+2026-06-07 21:21:48,139 | DEBUG | blog | Asking user for blog contents.
+2026-06-07 21:22:38,950 | INFO | blog | ✓ Blog created successfully. (ID: 1)
+2026-06-07 21:22:38,950 | INFO | storage | Saving posts
+2026-06-07 21:22:38,951 | INFO | storage | Successfully saved posts
+2026-06-07 21:22:38,952 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:22:41,925 | DEBUG | __main__ | User selected option: 2
+2026-06-07 21:22:41,926 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:22:52,979 | DEBUG | __main__ | User selected option: 3
+2026-06-07 21:23:10,604 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:41:21,915 | INFO | __main__ | Starting application.
+2026-06-07 21:41:21,916 | INFO | storage | Loading post
+2026-06-07 21:41:21,916 | INFO | storage | Successfully loaded all posts
+2026-06-07 21:41:21,916 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:41:28,190 | INFO | __main__ | Starting application.
+2026-06-07 21:41:28,190 | INFO | storage | Loading post
+2026-06-07 21:41:28,191 | INFO | storage | Successfully loaded all posts
+2026-06-07 21:41:28,191 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:41:31,374 | DEBUG | __main__ | User selected option: 1
+2026-06-07 21:41:31,375 | DEBUG | blog | Asking user for blog contents.
+2026-06-07 21:41:36,478 | INFO | blog | ✓ Blog created successfully. (ID: 2)
+2026-06-07 21:41:36,478 | INFO | storage | Saving posts
+2026-06-07 21:41:36,480 | INFO | storage | Successfully saved posts
+2026-06-07 21:41:36,480 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:41:40,271 | DEBUG | __main__ | User selected option: 3
+2026-06-07 21:41:44,031 | WARNING | blog | No post found with that title and author.
+2026-06-07 21:41:44,032 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:43:34,083 | DEBUG | __main__ | User selected option: python -u "/home/bea4tz_dave/Coding/miniprojects/mini_blog_CLI/blog.py"
+2026-06-07 21:43:34,085 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:43:34,086 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:43:43,088 | DEBUG | __main__ | User selected option: 2
+2026-06-07 21:43:43,089 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:46:46,202 | DEBUG | __main__ | User selected option: python -u "/home/bea4tz_dave/Coding/miniprojects/mini_blog_CLI/storage.py"
+2026-06-07 21:46:46,202 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:46:46,203 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:47:06,308 | INFO | __main__ | Starting application.
+2026-06-07 21:47:06,308 | INFO | storage | Loading post
+2026-06-07 21:47:06,308 | INFO | storage | Successfully loaded all posts
+2026-06-07 21:47:06,309 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:47:33,281 | DEBUG | __main__ | User selected option: python -u "/home/bea4tz_dave/Coding/miniprojects/mini_blog_CLI/main.py"
+2026-06-07 21:47:33,281 | WARNING | __main__ | Invalid choice entered.
+2026-06-07 21:47:33,282 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:47:37,126 | INFO | __main__ | Starting application.
+2026-06-07 21:47:37,126 | WARNING | storage | Existing data found in posts.json
+2026-06-07 21:47:44,323 | INFO | storage | User chose not to load existing data. Deleting old data.
+2026-06-07 21:47:44,324 | INFO | storage | Loading post
+2026-06-07 21:47:44,324 | WARNING | storage | DB_FILE does not exist
+2026-06-07 21:47:44,324 | INFO | storage | Returning empty list as posts
+2026-06-07 21:47:44,325 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:48:03,517 | INFO | __main__ | Starting application.
+2026-06-07 21:48:03,517 | INFO | storage | Loading post
+2026-06-07 21:48:03,518 | WARNING | storage | DB_FILE does not exist
+2026-06-07 21:48:03,518 | INFO | storage | Returning empty list as posts
+2026-06-07 21:48:03,518 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:48:05,687 | DEBUG | __main__ | User selected option: 1
+2026-06-07 21:48:05,689 | DEBUG | blog | Asking user for blog contents.
+2026-06-07 21:48:08,101 | INFO | blog | ✓ Blog created successfully. (ID: 1)
+2026-06-07 21:48:08,102 | INFO | storage | Saving posts
+2026-06-07 21:48:08,103 | INFO | storage | Successfully saved posts
+2026-06-07 21:48:08,104 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:48:13,307 | DEBUG | __main__ | User selected option: 3
+2026-06-07 21:48:14,659 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:48:22,928 | DEBUG | __main__ | User selected option: 4
+2026-06-07 21:48:27,585 | INFO | storage | Saving posts
+2026-06-07 21:48:27,588 | INFO | storage | Successfully saved posts
+2026-06-07 21:48:27,589 | INFO | blog | ✓ Post 'cc' by cc deleted successfully.
+2026-06-07 21:48:27,589 | DEBUG | __main__ | Displaying menu to user.
+2026-06-07 21:48:40,291 | DEBUG | __main__ | User selected option: 5
+2026-06-07 21:48:40,292 | DEBUG | blog | Prompting user for search keyword.
+2026-06-07 21:48:42,425 | INFO | blog | No posts found matching the search keyword.
+2026-06-07 21:48:42,425 | DEBUG | __main__ | Displaying menu to user.
